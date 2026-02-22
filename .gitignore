@@ -1,0 +1,39 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+secrets.*
+
+# Local agent/tooling state
+.codex/
+.copilot/
+.cursor-server
+.vscode-server
+.windsurf-server
+.lightning_studio/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Local/data artifacts
+Textbooks/
+data/
+nltk_data/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+.wget-hsts

@@ -1,0 +1,34 @@
+# ============================================================
+# Multi-Agent RAG System - BTech Project
+# Subjects: OS, CN, ML
+# ============================================================
+
+# ── UI ──────────────────────────────────────────────────────
+streamlit                          # Main web UI framework
+
+# ── PDF Extraction ──────────────────────────────────────────
+PyMuPDF                            # Primary PDF text extraction (fitz)
+pdfplumber                         # Fallback for complex/scanned PDF layouts
+
+# ── Text Processing ─────────────────────────────────────────
+nltk                               # Sentence tokenization for smart chunking
+tiktoken                           # Token counting for chunk size control
+
+# ── Embeddings (HuggingFace) ────────────────────────────────
+sentence-transformers              # BAAI/bge-large-en-v1.5 embedding model
+huggingface-hub                    # HuggingFace model hub access
+transformers                       # Core HuggingFace transformers
+torch                              # PyTorch backend for sentence-transformers
+
+# ── Vector Database ─────────────────────────────────────────
+chromadb                           # Vector DB for storing & retrieving chunks
+qdrant-client
+# ── LLM - Groq API ──────────────────────────────────────────
+groq                               # Groq API client (fast LLM inference)
+
+# ── Environment & Config ────────────────────────────────────
+python-dotenv                      # Load .env variables (HF token, Groq key)
+
+# ── Utilities ───────────────────────────────────────────────
+tqdm                               # Progress bars during indexing
+pandas                             # Metadata handling & manifest management
